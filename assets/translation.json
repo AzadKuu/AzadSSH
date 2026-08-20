@@ -1,0 +1,36 @@
+{
+  "zh_CN": {
+    "app.title": "AzadSSH",
+    "nav.connections": "连接",
+    "nav.terminal": "终端",
+    "nav.files": "文件",
+    "nav.tunnels": "隧道",
+    "nav.snippets": "片段",
+    "nav.settings": "设置",
+    "home.welcome": "欢迎使用 AzadSSH",
+    "home.hint": "在「连接」页新建一个 SSH 连接开始",
+    "common.new": "新建",
+    "common.delete": "删除",
+    "common.edit": "编辑",
+    "common.cancel": "取消",
+    "common.confirm": "确认",
+    "common.save": "保存"
+  },
+  "en_US": {
+    "app.title": "AzadSSH",
+    "nav.connections": "Connections",
+    "nav.terminal": "Terminal",
+    "nav.files": "Files",
+    "nav.tunnels": "Tunnels",
+    "nav.snippets": "Snippets",
+    "nav.settings": "Settings",
+    "home.welcome": "Welcome to AzadSSH",
+    "home.hint": "Create an SSH connection in the Connections tab to start",
+    "common.new": "New",
+    "common.delete": "Delete",
+    "common.edit": "Edit",
+    "common.cancel": "Cancel",
+    "common.confirm": "Confirm",
+    "common.save": "Save"
+  }
+}
