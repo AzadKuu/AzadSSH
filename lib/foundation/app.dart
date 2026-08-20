@@ -30,9 +30,17 @@ class App {
 
   /// 应用初始化。在 runApp 之前调用。
   static Future<void> init() async {
-    WidgetsFlutterBinding.ensureInitialized();
-    final support = await getApplicationSupportDirectory();
-    dataPath = support.path;
-    await Appdata.instance.init();
+    print('[azad_ssh] App.init() enter, isOhos=$isOhos, isWindows=$isWindows');
+    try {
+      final support = await getApplicationSupportDirectory();
+      dataPath = support.path;
+      // 鸿蒙上不保证数据目录自动创建，需显式建（否则写文件失败）。
+      Directory(dataPath).createSync(recursive: true);
+      print('[azad_ssh] dataPath=$dataPath');
+      await Appdata.instance.init();
+      print('[azad_ssh] Appdata initialized');
+    } catch (e, s) {
+      print('[azad_ssh] App.init() FAILED: $e\n$s');
+    }
   }
 }
