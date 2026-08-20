@@ -23,10 +23,10 @@ dependencies:
   dio: ^5.9.2
 
   # SSH 核心（纯 Dart，跨平台无原生障碍）
-  dartssh2: ^2.1.0
+  dartssh2: ^3.3.0
 
   # 终端模拟
-  xterm: ^4.1.0
+  xterm: ^4.0.0
 
   # 加密 / 密钥
   pointycastle: ^4.0.0
@@ -38,7 +38,7 @@ dependencies:
 
   # 工具
   uuid: ^4.5.1
-  intl: ^0.19.0
+  intl: ^0.20.2
   yaml: ^3.1.3
 
 dev_dependencies:
